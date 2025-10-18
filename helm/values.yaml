@@ -5,4 +5,4 @@ deployment:
 hpa:
   cpuUtilization: 15
 tgb:
-  arn: arn:aws:elasticloadbalancing:us-east-1:315069654700:targetgroup/roboshop-dev/87cf24a5bad2586a
+  arn: arn:aws:elasticloadbalancing:us-east-1:658775564324:targetgroup/roboshop-dev/87cf24a5bad2586a
