@@ -1,7 +1,7 @@
 deployment:
   replicas: 1
   imageVersion: 1.0.0
-  imageURL: 315069654700.dkr.ecr.us-east-1.amazonaws.com/roboshop/frontend
+  imageURL: 658775564324.dkr.ecr.us-east-1.amazonaws.com/roboshop/frontend
 hpa:
   cpuUtilization: 15
 tgb:
